@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khaledelsayedsoliman-ux.github.io/lake-point-roofing-brookfield/sitemap.xml
